@@ -1,0 +1,104 @@
+/* REV61 — isolated login refinements. Reference: AFX Motion gateway typography.
+   Single image contains the complete user-supplied AFX wordmark and crossing rounded-square.
+   NO second CSS border, glyph reconstruction, or image animation.
+   No changes to working logo animation outside login, My Effects, catalog, host, licensing. */
+body.afx-v10 .afx60MotionGateway,
+body.afx-v10 .afx60MotionGateway button,
+body.afx-v10 .afx60MotionGateway input,
+body.afx-v10 .afx60MotionGateway summary,
+body.afx-v10 .afx60MotionGateway p,
+body.afx-v10 .afx60MotionGateway label {
+  font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseTitle {
+  font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif!important;
+  font-size:29px!important;
+  font-weight:700!important;
+  letter-spacing:-1.3px!important;
+  line-height:1.16!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseCopy {
+  font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif!important;
+  font-size:10.5px!important;
+  letter-spacing:.04px!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseKicker,
+body.afx-v10 .afx60MotionGateway .licenseInputLabel {
+  font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif!important;
+  font-weight:700!important;
+  letter-spacing:1.1px!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseActivate:not(.licenseRenew) {
+  font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif!important;
+  font-size:10px!important;
+  font-weight:700!important;
+}
+/* License keys retain an easy-to-read mono face, like the Motion reference input. */
+body.afx-v10 .afx60MotionGateway .afx60KeyWrap .licenseField {
+  font-family:Consolas,"Courier New",monospace!important;
+  font-size:10.5px!important;
+  letter-spacing:.1px!important;
+}
+body.afx-v10 .afx60MotionGateway .afx52Intro {
+  position:relative!important;
+  isolation:isolate!important;
+}
+body.afx-v10 .afx60MotionGateway .afx61HeroLogo {
+  position:absolute!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  left:50%!important;
+  top:38%!important;
+  width:min(285px,calc(100% - 52px))!important;
+  height:auto!important;
+  padding:0!important;
+  margin:0!important;
+  transform:translate(-50%,-50%)!important;
+  pointer-events:none!important;
+  z-index:1!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+body.afx-v10 .afx60MotionGateway .afx61HeroArtwork {
+  display:block!important;
+  height:auto!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:0!important;
+  object-fit:contain!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  filter:none!important;
+  user-select:none!important;
+  -webkit-user-drag:none!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60IntroBottom {position:relative!important;z-index:2!important}
+/* Resize logo independently when stacked, preserving title and Free form. */
+@media(max-width:650px){
+  body.afx-v10 .afx60MotionGateway .afx52Intro {
+    min-height:242px!important;
+    padding-top:158px!important;
+  }
+  body.afx-v10 .afx60MotionGateway .afx61HeroLogo {
+    width:min(183px,calc(100% - 78px))!important;
+    top:39%!important;
+  }
+  body.afx-v10 .afx60MotionGateway .licenseTitle {font-size:27px!important;}
+}
+@media(max-width:390px){
+  body.afx-v10 .afx60MotionGateway .afx52Intro {
+    min-height:218px!important;
+    padding-top:139px!important;
+  }
+  body.afx-v10 .afx60MotionGateway .afx61HeroLogo {
+    width:min(160px,calc(100% - 62px))!important;
+    top:37%!important;
+  }
+  body.afx-v10 .afx60MotionGateway .licenseTitle {font-size:25px!important;}
+}
+@media(max-height:520px) and (min-width:651px){
+  body.afx-v10 .afx60MotionGateway .afx61HeroLogo{width:min(195px,calc(100% - 68px))!important;top:36%!important}
+}

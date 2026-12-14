@@ -1,0 +1,284 @@
+/* REV60 — screenshot-based AFX Motion login composition, AFX Effects identity.
+   Scoped only to #licenseModal .afx60MotionGateway. Other logo instances,
+   their 4.74-second sweep, UI, host.jsx, and license handlers are unchanged. */
+body.afx-v10 .licenseModal,
+html.afx-license-locked body.afx-v10 .licenseModal{
+  padding:clamp(12px,2.75vw,22px)!important;
+  background:radial-gradient(ellipse 62% 27% at 50% 0%,rgba(75,0,180,.30),transparent 87%),linear-gradient(180deg,#0e0e13,#0b0b0e 82%)!important;
+}
+body.afx-v10 .licenseModal::before{
+  display:block!important;
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  background-image:linear-gradient(rgba(165,150,195,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(165,150,195,.035) 1px,transparent 1px)!important;
+  background-size:28px 28px!important;
+  -webkit-mask-image:none!important;
+  mask-image:none!important;
+  pointer-events:none!important;
+  z-index:0!important;
+}
+body.afx-v10 .licenseModal::after{content:none!important;display:none!important}
+body.afx-v10 .licenseCard.afx60MotionGateway,
+html.afx-license-locked body.afx-v10 .licenseModal .licenseCard.afx60MotionGateway{
+  box-sizing:border-box!important;
+  display:block!important;
+  width:min(734px,100%)!important;
+  max-width:734px!important;
+  min-width:0!important;
+  max-height:calc(100vh - 24px)!important;
+  overflow:hidden auto!important;
+  border-radius:21px!important;
+  border:1px solid #33343b!important;
+  padding:0!important;
+  background:#131317!important;
+  box-shadow:0 21px 70px rgba(0,0,0,.33)!important;
+  color:#f7f7f9!important;
+}
+body.afx-v10 .afx60MotionGateway .afx52Columns{
+  display:grid!important;
+  grid-template-columns:minmax(0,52.5%) minmax(0,47.5%)!important;
+  min-height:388px!important;
+  align-items:stretch!important;
+}
+body.afx-v10 .afx60MotionGateway .afx52Intro{
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:flex-end!important;
+  box-sizing:border-box!important;
+  min-width:0!important;
+  padding:32px 29px 48px!important;
+  margin:0!important;
+  background:linear-gradient(143deg,#222226,#18181d 93%)!important;
+  border-right:1px solid #303036!important;
+  border-bottom:0!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60IntroBottom{width:100%;min-width:0}
+body.afx-v10 .afx60MotionGateway .licenseKicker{
+  display:block!important;
+  color:#8653ff!important;
+  font-size:8px!important;
+  line-height:1.3!important;
+  letter-spacing:.15em!important;
+  font-weight:800!important;
+  margin:0 0 8px!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseTitle{
+  font-family:Arial,"Segoe UI",sans-serif!important;
+  font-size:29px!important;
+  line-height:1.14!important;
+  letter-spacing:-.046em!important;
+  font-weight:800!important;
+  color:#f9fafb!important;
+  max-width:none!important;
+  margin:0 0 7px!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseCopy,
+html.afx-license-locked body.afx-v10 .afx60MotionGateway .licenseCopy{
+  display:block!important;
+  font-size:10.5px!important;
+  line-height:1.52!important;
+  max-width:330px!important;
+  font-weight:400!important;
+  margin:0!important;
+  color:#a8a8b0!important;
+}
+body.afx-v10 .afx60MotionGateway .afx52FormColumn{
+  box-sizing:border-box!important;
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  padding:30px 27px!important;
+  min-width:0!important;
+  margin:0!important;
+  background:#111115!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60FormBody{min-width:0;width:100%;position:relative;top:12px}
+body.afx-v10 .afx60MotionGateway .licenseInputLabel{
+  display:block!important;
+  font-size:8px!important;
+  letter-spacing:.15em!important;
+  color:#9b9ba6!important;
+  font-weight:800!important;
+  margin:0 0 9px!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60KeyWrap{position:relative;min-width:0;width:100%}
+body.afx-v10 .afx60MotionGateway .afx60KeyWrap .licenseField{
+  box-sizing:border-box!important;
+  background:#0c0d11!important;
+  color:#ebecf0!important;
+  border:1px solid #353640!important;
+  border-radius:11px!important;
+  width:100%!important;
+  height:47px!important;
+  min-height:47px!important;
+  padding:0 46px 0 14px!important;
+  font-size:11px!important;
+  font-family:"Segoe UI",Arial,sans-serif!important;
+  outline:none!important;
+  box-shadow:none!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseField::placeholder{
+  color:#81818b!important;
+  opacity:1!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseField:focus{
+  border-color:#6334dd!important;
+  box-shadow:0 0 0 2px rgba(101,52,225,.17)!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60RevealKey{
+  position:absolute!important;
+  z-index:2!important;
+  right:5px!important;top:50%!important;
+  transform:translateY(-50%)!important;
+  width:35px!important;height:35px!important;
+  display:grid!important;place-items:center!important;
+  border:0!important;
+  background:transparent!important;
+  color:#82838d!important;
+  padding:0!important;
+  border-radius:7px!important;
+  cursor:pointer!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60RevealKey:hover{color:#d6d6df!important;background:rgba(255,255,255,.045)!important}
+body.afx-v10 .afx60MotionGateway .afx60RevealKey svg{stroke:currentColor;stroke-width:1.65;fill:none;stroke-linejoin:round}
+body.afx-v10 .afx60MotionGateway .licenseActivate:not(.licenseRenew){
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:10px!important;
+  height:47px!important;
+  min-height:47px!important;
+  margin-top:10px!important;
+  border-radius:10px!important;
+  border:1px solid rgba(255,255,255,.11)!important;
+  background:linear-gradient(100deg,#3b00ce,#693cef)!important;
+  color:#fff!important;
+  font-size:10px!important;
+  font-weight:850!important;
+  letter-spacing:.02em!important;
+  box-shadow:none!important;
+  cursor:pointer!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseActivate:not(.licenseRenew):disabled{cursor:wait!important;opacity:.65!important}
+body.afx-v10 .afx60MotionGateway .licenseActivate:not(.licenseRenew):hover:not(:disabled){transform:translateY(-1px)!important;filter:brightness(1.07)!important}
+body.afx-v10 .afx60MotionGateway .licenseActivate:not(.licenseRenew)::after{content:none!important;display:none!important}
+body.afx-v10 .afx60MotionGateway .afx60Arrow{font-size:17px;font-weight:400;line-height:1}
+body.afx-v10 .afx60MotionGateway .licenseMsg{
+  box-sizing:border-box!important;
+  display:block!important;
+  min-height:24px!important;
+  border-radius:9px!important;
+  background:rgba(115,27,64,.13)!important;
+  color:#dc7687!important;
+  text-align:center!important;
+  line-height:1.5!important;
+  font-size:9px!important;
+  padding:5px 8px!important;
+  margin:11px 0 13px!important;
+  overflow-wrap:anywhere!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseMsg:empty::before{
+  content:"Enter your AFX Effects key to continue.";
+  color:#cf727f!important;
+}
+body.afx-v10 .afx60MotionGateway .licenseMsg.ok{background:rgba(33,160,104,.11)!important;color:#89ddb3!important}
+body.afx-v10 .afx60MotionGateway .licenseState.show{
+  background:#19191f!important;
+  border:1px solid #383842!important;
+  color:#c8c8d5!important;
+  border-radius:9px!important;
+  padding:12px!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60Security{
+  display:flex!important;justify-content:space-between!important;
+  gap:10px!important;align-items:center!important;
+  border-top:1px solid #292931!important;
+  padding-top:12px!important;
+  color:#7b7b87!important;
+  font-size:8px!important;
+  font-weight:600!important;
+  line-height:1.4!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60SecurityLeft{display:flex;align-items:center;gap:7px;min-width:0}
+body.afx-v10 .afx60MotionGateway .afx60SecurityDot{height:6px;width:6px;flex:0 0 6px;border-radius:100%;background:#35d78d;box-shadow:0 0 11px rgba(53,215,141,.20)}
+body.afx-v10 .afx60MotionGateway .afx60SecurityRight{text-align:right;font-size:7.5px;white-space:nowrap;color:#555661}
+body.afx-v10 .afx60MotionGateway .freeKeyRequest{
+  box-sizing:border-box!important;
+  border:0!important;
+  margin:12px 0 0!important;
+  padding:0!important;
+  background:transparent!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60FreeSummary{
+  display:table!important;
+  list-style:none!important;
+  margin:0 auto!important;
+  color:#787985!important;
+  font-size:9px!important;
+  cursor:pointer!important;
+  font-weight:500!important;
+  text-align:center!important;
+  padding:4px 7px!important;
+}
+body.afx-v10 .afx60MotionGateway .afx60FreeSummary::-webkit-details-marker{display:none}
+body.afx-v10 .afx60MotionGateway .afx60FreeSummary:hover{color:#c4b0ff!important}
+body.afx-v10 .afx60MotionGateway .afx60FreeContent{padding:14px 0 0!important}
+body.afx-v10 .afx60MotionGateway .freeKeyRequestTitle{font-size:11px!important;margin:0 0 5px!important}
+body.afx-v10 .afx60MotionGateway .freeKeyRequestHelp{font-size:10px!important;margin:0 0 10px!important}
+body.afx-v10 .afx60MotionGateway .freeKeyRequestButton{margin-top:8px!important}
+body.afx-v10 .afx60MotionGateway #licenseFreeEmailHint{font-size:9px!important;margin:9px 0 6px!important;color:#9da0b0!important}
+body.afx-v10 .afx60MotionGateway #licenseFreeEmailInput{margin-top:7px!important}
+body.afx-v10 .afx60MotionGateway .licenseClose{z-index:3!important}
+/* The reference is wide, but CEP panels may be docked as narrow as 300px. */
+@media(max-width:650px){
+  body.afx-v10 .licenseCard.afx60MotionGateway,html.afx-license-locked body.afx-v10 .licenseModal .licenseCard.afx60MotionGateway{max-width:470px!important}
+  body.afx-v10 .afx60MotionGateway .afx52Columns{display:block!important;min-height:0!important}
+  body.afx-v10 .afx60MotionGateway .afx52Intro{
+    border-right:0!important;
+    border-bottom:1px solid #303036!important;
+    padding:30px 24px 22px!important;
+    min-height:165px!important;
+    justify-content:flex-end!important;
+  }
+  body.afx-v10 .afx60MotionGateway .licenseTitle{font-size:27px!important}
+  body.afx-v10 .afx60MotionGateway .afx52FormColumn{padding:26px 24px 20px!important}
+}
+@media(max-width:390px){
+  body.afx-v10 .afx60MotionGateway .afx52Intro{padding:22px 18px 18px!important;min-height:139px!important}
+  body.afx-v10 .afx60MotionGateway .afx52FormColumn{padding:21px 18px 18px!important}
+  body.afx-v10 .afx60MotionGateway .licenseTitle{font-size:25px!important}
+  body.afx-v10 .afx60MotionGateway .afx60Security{gap:6px!important;font-size:7.5px!important}
+  body.afx-v10 .afx60MotionGateway .afx60SecurityRight{font-size:7px!important}
+}
+@media(max-height:540px) and (min-width:651px){
+ body.afx-v10 .afx60MotionGateway .afx52Columns{min-height:310px!important}
+ body.afx-v10 .afx60MotionGateway .afx52Intro{padding-bottom:26px!important}
+ body.afx-v10 .afx60MotionGateway .afx52FormColumn{padding-top:19px!important;padding-bottom:19px!important}
+ body.afx-v10 .afx60MotionGateway .afx60FormBody{top:0}
+}
+/* Light-theme colors are only changed within this modal; logo in Home/header is untouched. */
+body.afx-v10[data-afx-theme='light'] .licenseModal,
+html.afx-license-locked body.afx-v10[data-afx-theme='light'] .licenseModal{
+  background:radial-gradient(ellipse 60% 26% at 50% 0%,rgba(98,55,230,.11),transparent 88%),#eff0f5!important;
+}
+body.afx-v10[data-afx-theme='light'] .licenseModal::before{
+  background-image:linear-gradient(rgba(81,86,110,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(81,86,110,.045) 1px,transparent 1px)!important;
+}
+body.afx-v10[data-afx-theme='light'] .licenseCard.afx60MotionGateway,
+html.afx-license-locked body.afx-v10[data-afx-theme='light'] .licenseModal .licenseCard.afx60MotionGateway{
+  background:#fff!important;color:#1b1c22!important;border-color:#d8dae2!important;
+}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .afx52Intro{background:#f3f4f7!important;border-color:#e2e4ea!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .licenseTitle{color:#202128!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .licenseCopy,
+html.afx-license-locked body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .licenseCopy{color:#676d7c!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .afx52FormColumn{background:#fff!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .licenseInputLabel{color:#555e70!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .afx60KeyWrap .licenseField{background:#f9fafb!important;color:#21212a!important;border-color:#d6d9e1!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .afx60RevealKey{color:#6d7281!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .licenseMsg{background:#fff1f3!important;color:#ac465d!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .licenseMsg:empty::before{color:#ac465d!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .afx60Security{border-top-color:#e1e3e9!important;color:#6d7280!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .afx60SecurityRight{color:#8b909c!important}
+body.afx-v10[data-afx-theme='light'] .afx60MotionGateway .afx60FreeSummary{color:#646a78!important}

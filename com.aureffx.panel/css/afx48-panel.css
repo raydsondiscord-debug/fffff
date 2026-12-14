@@ -1,0 +1,220 @@
+/* REV48 FINAL SCOPE: only real license modal, Home hero, and header badge.
+   Previous styles remain in place for Library, catalog, host, and settings. */
+
+/* One genuine activation surface: no v9 parallel splash or preview bypass. */
+body.afx-v10 #afxV9Gate, body.afx-v10 .afx-access-gate{display:none!important}
+body.afx-v10 .licenseModal{
+ background:radial-gradient(ellipse 75% 65% at 50% 4%,rgba(var(--afx-rgb),.10),transparent 77%),
+            radial-gradient(ellipse 55% 45% at 5% 100%,rgba(var(--afx-rgb),.035),transparent 90%),#0f0f12!important;
+ backdrop-filter:none!important;
+ -webkit-backdrop-filter:none!important;
+ padding:18px!important;
+ overflow:auto!important;
+ align-items:center!important;
+ justify-content:center!important;
+}
+body.afx-v10 .licenseCard{
+ box-sizing:border-box!important;
+ display:block!important;
+ width:min(454px,100%)!important;
+ max-height:calc(100vh - 32px)!important;
+ overflow-y:auto!important;
+ border:1px solid #39363f!important;
+ border-radius:18px!important;
+ padding:27px 29px 25px!important;
+ color:#f5f4f8!important;
+ background:linear-gradient(155deg,#1d1d21 0%,#19191d 58%,#171719 100%)!important;
+ box-shadow:0 28px 80px rgba(0,0,0,.50),0 2px 16px rgba(0,0,0,.18)!important;
+}
+body.afx-v10 .licenseModal::before,body.afx-v10 .licenseModal::after{display:none!important;content:none!important}
+body.afx-v10 .licenseCard:before{display:none!important;content:none!important}
+body.afx-v10 .licenseClose{display:none!important}
+body.afx-v10 .licenseBrand{
+ display:flex!important;align-items:center!important;gap:10px!important;
+ margin:0 0 25px!important;padding:0 0 18px!important;
+ border-bottom:1px solid #323137!important;min-height:42px!important;
+}
+body.afx-v10 .licenseBrandIcon{
+ flex:0 0 40px!important;width:40px!important;height:40px!important;
+ display:grid!important;place-items:center!important;
+ border-radius:12px!important;border:1px solid #44414b!important;
+ background:#242427!important;box-shadow:0 3px 9px rgba(0,0,0,.18)!important;
+ padding:5px!important;margin:0!important;position:relative!important;
+}
+body.afx-v10 .afx48-gate-glyph{
+ display:block!important;width:33px!important;height:24px!important;
+ background:var(--accent,#5500ff)!important;
+ -webkit-mask:url('../assets/afx-motion-v128-wordmark.png') center / contain no-repeat!important;
+ mask:url('../assets/afx-motion-v128-wordmark.png') center / contain no-repeat!important;
+}
+body.afx-v10 .licenseBrandName{
+ color:#f6f5fb!important;letter-spacing:.13em!important;
+ font-size:11px!important;font-weight:850!important;
+ white-space:nowrap!important;
+}
+body.afx-v10 .licenseBrandName b{color:#f6f5fb!important;font-weight:850!important}
+body.afx-v10 .licenseBrandVersion{
+ margin-left:auto!important;font-weight:750!important;font-size:8px!important;
+ letter-spacing:.055em!important;border:1px solid #403d47!important;
+ border-radius:99px!important;padding:6px 8px!important;
+ background:#25242a!important;color:#a9a5b3!important;white-space:nowrap!important;
+}
+body.afx-v10 .licenseKicker{
+ color:var(--accent,#5500ff)!important;font-size:9px!important;
+ letter-spacing:.19em!important;font-weight:900!important;
+ margin:0 0 8px!important;
+}
+body.afx-v10 .licenseTitle{
+ font-size:25px!important;line-height:1.15!important;letter-spacing:-.7px!important;
+ color:#f8f7fa!important;margin:0 0 10px!important;font-weight:900!important;
+}
+body.afx-v10 .licenseCopy{
+ font-size:11px!important;line-height:1.55!important;
+ color:#a6a2ae!important;margin:0 0 23px!important;
+}
+body.afx-v10 #licenseActivationFields{margin:0!important}
+body.afx-v10 .licenseInputLabel{
+ display:block!important;font-size:9px!important;letter-spacing:.1em!important;
+ font-weight:800!important;color:#c7c3d0!important;margin:0 0 9px!important;
+}
+body.afx-v10 .licenseField{
+ display:block;width:100%;min-width:0;min-height:42px!important;
+ height:42px!important;padding:0 13px!important;
+ border:1px solid #393641!important;border-radius:11px!important;
+ background:#111115!important;color:#f7f6fa!important;
+ box-shadow:none!important;font-size:11px!important;outline:0!important;
+}
+body.afx-v10 .licenseField::placeholder{color:#777380!important}
+body.afx-v10 .licenseField:focus{
+ border-color:var(--accent,#5500ff)!important;
+ box-shadow:0 0 0 2px rgba(var(--afx-rgb),.16)!important;
+}
+body.afx-v10 .licenseActivate:not(.licenseRenew){
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;min-height:44px!important;height:44px!important;
+ margin:12px 0 0!important;padding:0 12px!important;
+ border:1px solid rgba(var(--afx-rgb),.82)!important;border-radius:11px!important;
+ background:var(--accent,#5500ff)!important;
+ color:white!important;font-size:11px!important;font-weight:900!important;
+ box-shadow:none!important;letter-spacing:.015em!important;
+}
+body.afx-v10 .freeKeyRequest{
+ padding:20px 0 0!important;margin:23px 0 0!important;
+ border-top:1px solid #36343d!important;
+}
+body.afx-v10 .freeKeyRequestTitle{
+ color:#f2f0f7!important;font-size:12px!important;font-weight:850!important;
+ margin:0 0 7px!important;
+}
+body.afx-v10 .freeKeyRequestHelp{
+ margin:0 0 12px!important;color:#aaa6b2!important;
+ font-size:10px!important;line-height:1.45!important;
+}
+body.afx-v10 .freeKeyRequestButton{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;min-height:42px!important;height:42px!important;
+ margin-top:10px!important;padding:0 12px!important;
+ background:rgba(var(--afx-rgb),.10)!important;
+ color:#efecf8!important;border:1px solid rgba(var(--afx-rgb),.58)!important;
+ border-radius:11px!important;font-size:10.5px!important;font-weight:800!important;
+}
+body.afx-v10 .freeKeyRequestMessage{line-height:1.55!important;margin-top:9px!important}
+body.afx-v10 .licenseState,body.afx-v10 .licenseMsg{font-size:11px!important;line-height:1.5!important}
+body.afx-v10[data-afx-theme='light'] .licenseModal{
+ background:radial-gradient(circle at 50% 0%,rgba(var(--afx-rgb),.08),transparent 45%),#e8e7ed!important;
+}
+body.afx-v10[data-afx-theme='light'] .licenseCard{
+ background:linear-gradient(155deg,#fff,#f9f8fb)!important;color:#27232c!important;
+ border-color:#d8d3e0!important;box-shadow:0 20px 60px #19152224!important;
+}
+body.afx-v10[data-afx-theme='light'] .licenseTitle,
+body.afx-v10[data-afx-theme='light'] .licenseBrandName,
+body.afx-v10[data-afx-theme='light'] .freeKeyRequestTitle{color:#27232c!important}
+body.afx-v10[data-afx-theme='light'] .licenseBrandName b{color:#27232c!important}
+body.afx-v10[data-afx-theme='light'] .licenseCopy,
+body.afx-v10[data-afx-theme='light'] .freeKeyRequestHelp{color:#625e6e!important}
+body.afx-v10[data-afx-theme='light'] .licenseField{background:#f6f4f8!important;color:#211d29!important;border-color:#d5d0dc!important}
+body.afx-v10[data-afx-theme='light'] .licenseBrandIcon{background:#efedf3!important}
+body.afx-v10[data-afx-theme='light'] .freeKeyRequest{border-color:#d8d5df!important}
+@media(max-width:470px){
+ body.afx-v10 .licenseModal{padding:10px!important;align-items:flex-start!important}
+ body.afx-v10 .licenseCard{padding:19px 18px 21px!important;max-height:calc(100vh - 20px)!important;margin:auto!important}
+ body.afx-v10 .licenseBrand{flex-wrap:wrap!important;gap:7px!important}
+ body.afx-v10 .licenseBrandVersion{margin-left:auto!important}
+ body.afx-v10 .licenseTitle{font-size:21px!important}
+}
+
+/* Home: remove abandoned giant emblem; focus the user's attention on categories. */
+body.afx-v10 .homeHero,body.afx-v9 .homeHero{
+ display:block!important;grid-template-columns:minmax(0,1fr)!important;
+ min-height:0!important;padding-bottom:26px!important;
+}
+body.afx-v10 .homeHero .afx-home-hero-mark,
+body.afx-v10 .homeHero .afx-official-logo--hero,
+body.afx-v10 .homeHero .homeLogo{display:none!important}
+body.afx-v10 .afx-home-hero-copy{max-width:680px!important}
+
+/* Single visible animated wordmark attached to the header's real #brandHome.
+   Deliberately overrules pre-REV48 hidden/legacy canvases. */
+body.afx-v10 #brandHome{overflow:hidden!important;isolation:isolate!important;position:relative!important;
+ width:42px!important;height:42px!important;min-width:42px!important;flex:0 0 42px!important;
+ border-radius:12px!important;background:#242427!important;border:1px solid #48454e!important;
+ box-shadow:none!important;display:flex!important;align-items:center!important;justify-content:center!important;
+}
+body.afx-v10 #brandHome .afx-official-logo--badge{
+ position:relative!important;z-index:3!important;
+ width:37px!important;max-width:37px!important;height:25px!important;max-height:25px!important;
+ flex:0 0 37px!important;visibility:visible!important;opacity:1!important;
+ margin:0!important;pointer-events:none!important;
+}
+body.afx-v10 #brandHome .afx-logo-painted{
+ background:var(--accent,#5500ff)!important;
+ -webkit-mask-image:url('../assets/afx-motion-v128-wordmark.png')!important;
+ mask-image:url('../assets/afx-motion-v128-wordmark.png')!important;
+ -webkit-mask-size:contain!important;mask-size:contain!important;
+ -webkit-mask-position:center!important;mask-position:center!important;
+ visibility:visible!important;opacity:1!important;
+}
+body.afx-v10 #brandHome>.afx48-rotor{
+ position:absolute!important;display:block!important;visibility:visible!important;
+ top:0!important;left:0!important;right:0!important;bottom:0!important;
+ width:100%!important;height:100%!important;border-radius:inherit!important;
+ pointer-events:none!important;overflow:visible!important;
+ z-index:8!important;transform-origin:center center!important;
+ -webkit-transform-origin:center center!important;
+ animation:afx48-spin 7.2s linear infinite;
+}
+body.afx-v10 #brandHome>.afx48-glyph-glint{
+ position:absolute!important;z-index:7!important;pointer-events:none!important;
+ display:block;visibility:visible!important;opacity:.88!important;
+ width:37px!important;height:25px!important;left:50%!important;top:50%!important;
+ margin-left:-18.5px!important;margin-top:-12.5px!important;
+ background:linear-gradient(100deg,transparent 0%,transparent 28%,rgba(255,255,255,.10) 38%,rgba(255,255,255,.98) 49%,rgba(255,255,255,.38) 54%,transparent 70%)!important;
+ background-size:260% 100%!important;background-repeat:no-repeat!important;
+ -webkit-mask:url('../assets/afx-motion-v128-wordmark.png') center / contain no-repeat!important;
+ mask:url('../assets/afx-motion-v128-wordmark.png') center / contain no-repeat!important;
+}
+body.afx-v10 #brandHome .afx48-spark{
+ position:absolute!important;display:block!important;
+ width:12px!important;height:12px!important;
+ top:-4px!important;left:calc(50% - 6px)!important;
+ border-radius:50%!important;
+ background:radial-gradient(circle,#fff 0%,rgba(255,255,255,.95) 16%,rgba(var(--afx-rgb),.95) 44%,rgba(var(--afx-rgb),0) 80%)!important;
+ box-shadow:0 0 9px 3px rgba(var(--afx-rgb),.55)!important;
+}
+body.afx-v10 #brandHome .afx48-beam{
+ position:absolute!important;display:block!important;
+ top:0!important;left:0!important;right:0!important;bottom:0!important;
+ border-radius:inherit!important;
+ background:conic-gradient(from 0deg at 50% 50%,transparent 0deg,transparent 298deg,rgba(var(--afx-rgb),.04) 315deg,rgba(var(--afx-rgb),.38) 342deg,rgba(255,255,255,.21) 352deg,transparent 360deg)!important;
+ opacity:.64!important;pointer-events:none!important;
+}
+@keyframes afx48-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+body.afx-v10.afx-no-motion #brandHome>.afx48-rotor,body.afx-v10.afx-no-motion #brandHome>.afx48-glyph-glint{display:none!important}
+body.afx-v10 #brandHome>.afx46-header-anim,
+body.afx-v10 #brandHome>.afx47-light,
+body.afx-v10 #brandHome>.afx47-reflection,
+body.afx-v10 #brandHome>.afx128-motion-badge,
+body.afx-v10 #brandHome>#afxBadgeScriptSweep{display:none!important}
+body.afx-v10 .topbar .afx-theme-quick,
+body.afx-v10 .topbar #profileBtn{border-radius:50%!important}

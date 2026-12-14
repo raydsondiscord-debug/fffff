@@ -1,0 +1,83 @@
+/* REV65: Paid-only overlay above the existing Effects library.
+   It deliberately does not inherit .licenseModal's full-screen login styling. */
+body.afx-v10 .afx65UpgradeOverlay{
+  position:fixed;inset:0;z-index:1700;display:flex;align-items:center;justify-content:center;
+  padding:14px;box-sizing:border-box;overflow:auto;
+  background:rgba(4,4,10,.57);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .17s ease,visibility 0s linear .17s;
+}
+body.afx-v10 .afx65UpgradeOverlay.open{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .17s ease}
+body.afx-v10 .afx65UpgradeCard{
+  box-sizing:border-box;position:relative;isolation:isolate;width:min(410px,100%);
+  max-height:calc(100vh - 28px);overflow:auto;margin:auto;
+  padding:29px 27px 23px;border:1px solid rgba(var(--afx-rgb),.32);border-radius:19px;
+  background:linear-gradient(150deg,#222126 0%,#16161b 39%,#0f0f13 100%);
+  color:#f7f6fa;box-shadow:0 22px 66px rgba(0,0,0,.66),0 0 32px rgba(var(--afx-rgb),.12);
+  font-family:'Trebuchet MS','Segoe UI',sans-serif;
+}
+body.afx-v10 .afx65UpgradeCard::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:2px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(var(--afx-rgb),.72) 30%,var(--accent) 50%,rgba(var(--afx-rgb),.72) 69%,transparent);
+}
+body.afx-v10 .afx65UpgradeClose{
+  position:absolute;right:14px;top:13px;width:30px;height:30px;display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.13);border-radius:9px;background:rgba(255,255,255,.035);
+  font-size:20px;line-height:1;color:#b9b5c4;cursor:pointer;
+}
+body.afx-v10 .afx65UpgradeClose:hover{color:white;background:rgba(255,255,255,.11)}
+body.afx-v10 .afx65UpgradeKicker{color:var(--afx29-readable-accent,var(--accent));letter-spacing:.18em;font-size:9px;font-weight:800;margin-bottom:8px}
+body.afx-v10 .afx65UpgradeTitle{font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-.04em;margin:0 25px 11px 0;color:#f9f8fb}
+body.afx-v10 .afx65UpgradeDescription{margin:0 0 16px;font-size:11px;line-height:1.55;color:#a5a3b0}
+body.afx-v10 .afx65UpgradeCurrent{
+  display:flex;align-items:center;gap:9px;padding:11px 12px;margin-bottom:20px;
+  border-radius:9px;border:1px solid rgba(70,214,142,.13);background:rgba(37,138,90,.075);
+  color:#b6c7bd;font-size:10px;line-height:1.4;
+}
+body.afx-v10 .afx65UpgradeDot{width:6px;height:6px;flex:none;border-radius:50%;background:#42d98d;box-shadow:0 0 8px rgba(66,217,141,.3)}
+body.afx-v10 .afx65UpgradeLabel{display:block;font-size:9px;font-weight:800;letter-spacing:.10em;color:#b7b8c4;margin:0 0 9px}
+body.afx-v10 .afx65UpgradeInputWrap{display:flex;position:relative;min-height:43px}
+body.afx-v10 #afx65UpgradeKey{
+  box-sizing:border-box;display:block;width:100%;min-width:0;height:44px;padding:0 48px 0 13px;
+  border:1px solid #39333f;border-radius:10px;background:#101014;color:#f4f0ff;
+  font:11px Consolas,monospace;outline:none;
+}
+body.afx-v10 #afx65UpgradeKey:focus{border-color:var(--accent);box-shadow:0 0 0 2px rgba(var(--afx-rgb),.17)}
+body.afx-v10 #afx65UpgradeKey::placeholder{color:#7d7887}
+body.afx-v10 .afx65UpgradeReveal{
+  position:absolute;right:3px;top:4px;bottom:4px;width:38px;border:0;background:transparent;
+  color:#9690a8;font-size:15px;cursor:pointer;
+}
+body.afx-v10 .afx65UpgradeReveal:hover{color:#efebfc}
+body.afx-v10 .afx65UpgradeMessage{min-height:16px;margin:10px 1px 0;font-size:10px;line-height:1.4;color:#bcb6ca}
+body.afx-v10 .afx65UpgradeMessage.error{color:#ff95a4}
+body.afx-v10 .afx65UpgradeMessage.ok{color:#7bdd9e}
+body.afx-v10 .afx65UpgradeSubmit{
+  width:100%;height:43px;display:flex;justify-content:center;align-items:center;gap:13px;
+  margin-top:7px;border:1px solid rgba(var(--afx-rgb),.56);border-radius:10px;
+  background:var(--accent);color:var(--afx-accent-fg,#ffffff);
+  box-shadow:0 7px 22px rgba(var(--afx-rgb),.19);
+  font:800 11px 'Trebuchet MS','Segoe UI',sans-serif;cursor:pointer;
+}
+body.afx-v10 .afx65UpgradeSubmit:hover:not(:disabled){filter:brightness(1.12)}
+body.afx-v10 .afx65UpgradeSubmit:disabled{opacity:.56;cursor:wait}
+body.afx-v10 .afx65UpgradeCancel{
+  display:block;width:100%;border:0;background:transparent;color:#a9a1b7;
+  margin-top:11px;padding:8px;font:11px 'Trebuchet MS','Segoe UI',sans-serif;cursor:pointer;
+}
+body.afx-v10 .afx65UpgradeCancel:hover{color:#e0d8ed}
+body.afx-v10 .afx65UpgradeCard button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeOverlay{background:rgba(18,16,29,.33)}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeCard{background:linear-gradient(155deg,#fff,#f6f4f9);color:#1c1925;border-color:rgba(var(--afx-rgb),.36);box-shadow:0 22px 60px rgba(41,26,58,.20),0 0 21px rgba(var(--afx-rgb),.07)}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeTitle{color:#231b30}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeDescription{color:#6c6675}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeClose{color:#6c637d;border-color:#d8cee1;background:#faf9fd}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeLabel{color:#636775}
+body.afx-v10[data-afx-theme='light'] #afx65UpgradeKey{background:#fff;color:#231b30;border-color:rgba(var(--afx-rgb),.26)}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeCurrent{color:#387453;background:#eaf8f0;border-color:#d0ead8}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeCancel{color:#625876}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeMessage{color:#5e536f}
+body.afx-v10[data-afx-theme='light'] .afx65UpgradeMessage.error{color:#b42a3e}
+@media(max-width:410px){body.afx-v10 .afx65UpgradeCard{padding:23px 17px 16px;border-radius:15px}body.afx-v10 .afx65UpgradeTitle{font-size:20px}}
+@media(max-height:440px){body.afx-v10 .afx65UpgradeOverlay{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){body.afx-v10 .afx65UpgradeOverlay{transition:none}}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.aureffx.panel"
+ ExtensionBundleVersion="2.0.11" ExtensionBundleName="AFX Effects">
+ <ExtensionList>
+  <Extension Id="com.aureffx.panel.main" Version="2.0.11"/>
+ </ExtensionList>
+ <ExecutionEnvironment>
+  <HostList><Host Name="AEFT" Version="[17.0,99.9]"/></HostList>
+  <LocaleList><Locale Code="All"/></LocaleList>
+  <RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="9.0"/></RequiredRuntimeList>
+ </ExecutionEnvironment>
+ <DispatchInfoList>
+  <Extension Id="com.aureffx.panel.main">
+   <DispatchInfo>
+    <Resources>
+     <MainPath>./index.html</MainPath>
+     <CEFCommandLine>
+      <Parameter>--enable-nodejs</Parameter>
+      <Parameter>--mixed-context</Parameter>
+     </CEFCommandLine>
+    </Resources>
+    <Lifecycle><AutoVisible>true</AutoVisible></Lifecycle>
+    <UI>
+     <Type>Panel</Type>
+     <Menu>AFX Effects</Menu>
+     <Geometry>
+      <Size><Width>390</Width><Height>620</Height></Size>
+      <MinSize><Width>300</Width><Height>420</Height></MinSize>
+      <MaxSize><Width>1600</Width><Height>1600</Height></MaxSize>
+     </Geometry>
+    </UI>
+   </DispatchInfo>
+  </Extension>
+ </DispatchInfoList>
+</ExtensionManifest>

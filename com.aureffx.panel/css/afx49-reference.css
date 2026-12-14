@@ -1,0 +1,88 @@
+/* Shared commercial header geometry and activation-form styles. */
+body.afx-v10 #brandHome{
+  display:block!important;position:relative!important;isolation:isolate!important;
+  box-sizing:border-box!important;width:42px!important;min-width:42px!important;height:42px!important;
+  flex:0 0 42px!important;overflow:hidden!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  border-radius:12px!important;padding:0!important;margin:0!important;
+}
+body.afx-v10 #brandHome::before,body.afx-v10 #brandHome::after{
+  content:none!important;display:none!important;
+}
+
+/* Premium neutral activation interface without older grid/circles/neon halos. */
+body.afx-v10 .licenseModal,
+html.afx-license-locked body.afx-v10 .licenseModal{
+  background:linear-gradient(165deg,#141417 0%,#111114 64%,#151519 100%)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  padding:18px!important;
+}
+body.afx-v10 .licenseModal::before,body.afx-v10 .licenseModal::after,
+body.afx-v10 .licenseCard::before{content:none!important;display:none!important}
+body.afx-v10 .licenseCard,
+html.afx-license-locked body.afx-v10 .licenseModal .licenseCard{
+  box-sizing:border-box!important;width:min(440px,100%)!important;
+  padding:28px 29px 26px!important;border:1px solid #3b3a42!important;
+  border-radius:20px!important;background:#1d1d20!important;
+  color:#f4f3f8!important;box-shadow:0 24px 58px #0008!important;
+  max-height:calc(100vh - 28px)!important;overflow-y:auto!important;
+}
+body.afx-v10 .licenseBrand{gap:11px!important;margin-bottom:26px!important}
+body.afx-v10 .licenseBrandIcon{
+  position:relative!important;display:block!important;flex:0 0 44px!important;
+  width:44px!important;height:44px!important;padding:0!important;
+  border:0!important;border-radius:12px!important;background:transparent!important;
+  box-shadow:none!important;overflow:hidden!important;
+}
+
+body.afx-v10 .licenseBrandName{font-size:13px!important;letter-spacing:.03em!important;font-weight:850!important;color:#faf9fc!important}
+body.afx-v10 .licenseBrandName b{color:inherit!important}
+body.afx-v10 .licenseBrandVersion{color:#b9b5c4!important;border:1px solid #48424f!important;background:#27252b!important;font-size:8px!important}
+body.afx-v10 .licenseKicker{color:#b5a4ee!important;font-size:9px!important;letter-spacing:.16em!important}
+body.afx-v10 .licenseTitle{font-size:24px!important;line-height:1.22!important;letter-spacing:-.025em!important;margin:8px 0 11px!important;color:#fcfbff!important}
+body.afx-v10 .licenseInputLabel{font-size:9px!important;color:#b8b5c0!important;letter-spacing:.12em!important}
+body.afx-v10 .licenseField{
+  height:44px!important;background:#141417!important;color:#fff!important;
+  border:1px solid #414048!important;border-radius:10px!important;
+  font-size:11px!important;padding:0 13px!important;box-shadow:none!important;
+}
+body.afx-v10 .licenseField:focus{border-color:#8255fa!important;box-shadow:0 0 0 3px #5500ff26!important}
+body.afx-v10 .licenseActivate:not(.licenseRenew){
+  height:44px!important;margin-top:12px!important;border:1px solid #7131ff!important;
+  background:#5500ff!important;border-radius:10px!important;box-shadow:none!important;
+  font-size:11px!important;font-weight:850!important;
+}
+body.afx-v10 .freeKeyRequest{margin-top:22px!important;padding-top:20px!important;border-top:1px solid #393840!important}
+body.afx-v10 .freeKeyRequestTitle{font-size:12px!important;color:#faf9fc!important}
+body.afx-v10 .freeKeyRequestHelp{display:block!important;font-size:10px!important;color:#a39fab!important}
+body.afx-v10 .freeKeyRequestButton{
+  min-height:43px!important;height:43px!important;border-radius:10px!important;
+  background:#2a2534!important;border:1px solid #655090!important;color:#f7f4ff!important;
+  box-shadow:none!important;
+}
+/* Light theme activation-form colors. */
+body.afx-v10[data-afx-theme="light"] .licenseModal,
+html.afx-license-locked body.afx-v10[data-afx-theme="light"] .licenseModal{
+  background:linear-gradient(160deg,#eeedf2,#e1dfe9)!important;
+}
+body.afx-v10[data-afx-theme="light"] .licenseCard{
+  background:#fbfafc!important;color:#24232a!important;
+  border-color:#d4d1da!important;box-shadow:0 23px 55px #1a11252b!important;
+}
+body.afx-v10[data-afx-theme="light"] .licenseBrandName,
+body.afx-v10[data-afx-theme="light"] .licenseTitle,
+body.afx-v10[data-afx-theme="light"] .freeKeyRequestTitle{color:#26242c!important}
+body.afx-v10[data-afx-theme="light"] .licenseBrandVersion{color:#4b4455!important;background:#eeeaf2!important;border-color:#d0cbd8!important}
+body.afx-v10[data-afx-theme="light"] .licenseKicker,
+body.afx-v10[data-afx-theme="light"] .licenseInputLabel{color:#645080!important}
+body.afx-v10[data-afx-theme="light"] .licenseField{background:#fff!important;color:#19171f!important;border-color:#d0ccd7!important}
+body.afx-v10[data-afx-theme="light"] .freeKeyRequest{border-color:#d7d2dc!important}
+body.afx-v10[data-afx-theme="light"] .freeKeyRequestHelp{color:#686373!important}
+body.afx-v10[data-afx-theme="light"] .freeKeyRequestButton{color:#43305f!important;background:#eeeaf6!important;border-color:#bcb0d1!important}
+@media(max-width:420px){body.afx-v10 .licenseCard{padding:22px 19px!important;border-radius:16px!important}body.afx-v10 .licenseBrand{margin-bottom:18px!important}}
+
+/* The locked modal has higher specificity than the ordinary light theme. */
+html.afx-license-locked body.afx-v10[data-afx-theme="light"] .licenseModal .licenseCard{
+ background:#fbfafc!important;color:#24232a!important;border-color:#d4d1da!important;
+ box-shadow:0 23px 55px #1a11252b!important;
+}

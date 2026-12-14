@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="AFX">
+ <title>AFX</title>
+ <g fill="#5500FF" transform="translate(-70 2) scale(.235)">
+  <path d="M318 578 L739 579 L670 489 L539 488 L636 380 L823 621 L965 621 L644 212 Z"/>
+  <path d="M668 191 L952 559 L954 429 L1181 429 L1192 418 L1127 345 L882 345 L882 280 L1111 280 L1214 391 L1303 304 L1197 191 Z"/>
+  <path d="M1609 191 L1453 192 L1208 427 L997 621 L1154 621 L1316 471 L1456 621 L1618 621 L1402 392 Z"/>
+ </g>
+ <!-- A single fine angled contour integrated with the AFX wordmark: no surrounding frame. -->
+ <path d="M98 42 L222 63" fill="none" stroke="#5500FF" stroke-width="1.1" opacity=".72" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,125 @@
+/* AFX Effects REV56 - focused visual polish on REV53 R2 (not REV54).
+ * Fixed #454545 outline. Exactly the original REV53 R2 rotating light
+ * and masked AFX glyph; no perimeter SVG, no global header line.
+ */
+
+/* The header, login and Home all render the SAME current AFX square.
+ * Parent clips the original 1.45x sweep so it cannot paint outside. */
+body.afx-v10 #brandHome,
+body.afx-v10 .licenseBrandIcon,
+body.afx-v10 .afx56HomeMark {
+  box-sizing:border-box!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  border-radius:12px!important;
+  border:0!important;
+  background:#211f24!important;
+  clip-path:inset(0 round 12px)!important;
+  -webkit-clip-path:inset(0 round 12px)!important;
+}
+body.afx-v10 #brandHome {width:42px!important;height:42px!important;min-width:42px!important;flex-basis:42px!important}
+body.afx-v10 .licenseBrandIcon {width:42px!important;height:42px!important;min-width:42px!important;flex-basis:42px!important}
+body.afx-v10 .afx56HomeMark {width:112px!important;height:112px!important;min-width:112px!important;margin:0 auto 11px!important;position:relative!important;flex:none!important}
+body.afx-v10 .afx56HomeMark > .afx52-logo {position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:block!important}
+body.afx-v10 #brandHome > .afx52-logo,
+body.afx-v10 .licenseBrandIcon > .afx52-logo,
+body.afx-v10 .afx56HomeMark > .afx52-logo {
+  isolation:isolate!important;overflow:hidden!important;box-sizing:border-box!important;
+  border-radius:12px!important;
+  clip-path:inset(0 round 12px)!important;
+  -webkit-clip-path:inset(0 round 12px)!important;
+  background:#211f24!important;
+}
+/* Border is an independent static top layer. Neither theme, Main Color,
+ * animation frames nor the CSS-light sweep can recolor or scale it. */
+body.afx-v10 #brandHome > .afx52-logo::after,
+body.afx-v10 .licenseBrandIcon > .afx52-logo::after,
+body.afx-v10 .afx56HomeMark > .afx52-logo::after {
+  content:""!important;display:block!important;position:absolute!important;
+  box-sizing:border-box!important;inset:0!important;pointer-events:none!important;
+  border:2px solid #454545!important;border-radius:12px!important;
+  background:none!important;opacity:1!important;z-index:20!important;
+  filter:none!important;box-shadow:none!important;transform:none!important;animation:none!important;
+}
+/* Remove both legacy topbar neon tracers; nothing crosses the AFX logo. */
+body.afx-v10 .topbar::before,body.afx-v10 .topbar::after {
+  content:none!important;display:none!important;animation:none!important;
+  -webkit-animation:none!important;
+}
+
+/* Rev53 R2 authentication dialog; improve readability and focus hierarchy,
+ * without copying the discarded Rev54 design. */
+body.afx-v10 .licenseCard,html.afx-license-locked body.afx-v10 .licenseModal .licenseCard {
+  width:min(800px,100%)!important;max-width:800px!important;
+  border:1px solid #37343e!important;border-radius:21px!important;
+  background:#111016!important;box-shadow:0 30px 100px rgba(0,0,0,.52)!important;
+}
+body.afx-v10 .afx52BrandRow {min-height:76px!important;padding:15px 28px!important}
+body.afx-v10 .afx52BrandRow .licenseBrand {gap:13px!important}
+body.afx-v10 .licenseBrandName {font-size:14px!important;letter-spacing:.045em!important}
+body.afx-v10 .licenseBrandVersion {padding:8px 11px!important;border-radius:999px!important;border-color:rgba(var(--afx-rgb),.28)!important;background:rgba(var(--afx-rgb),.075)!important;color:#c9bed5!important}
+body.afx-v10 .afx52Columns {grid-template-columns:minmax(0,0.93fr) minmax(0,1.07fr)!important}
+body.afx-v10 .afx52Intro {
+  padding:42px 31px 30px!important;
+  background:radial-gradient(circle at 10% 92%,rgba(var(--afx-rgb),.13),transparent 51%),linear-gradient(145deg,#191522,#141219 78%)!important;
+}
+body.afx-v10 .afx52Eyebrow {font-size:9px!important;letter-spacing:.16em!important;margin-bottom:46px!important}
+body.afx-v10 .licenseKicker {font-size:10px!important;letter-spacing:.15em!important;margin-bottom:11px!important}
+body.afx-v10 .licenseTitle {font-size:33px!important;line-height:1.13!important;letter-spacing:-.04em!important;margin-bottom:16px!important;max-width:320px!important}
+body.afx-v10 .licenseCopy {font-size:12px!important;line-height:1.65!important;max-width:290px!important}
+body.afx-v10 .afx52Rule {margin-top:28px!important;width:46px!important;height:3px!important;border-radius:3px!important}
+body.afx-v10 .afx52SideNote {font-size:10px!important;line-height:1.6!important}
+body.afx-v10 .afx52FormColumn {padding:34px 30px 28px!important}
+body.afx-v10 .afx52FormLabel {font-size:10px!important;margin-bottom:20px!important}
+body.afx-v10 .licenseInputLabel {font-size:10px!important;margin-bottom:10px!important;letter-spacing:.08em!important}
+body.afx-v10 .afx52Gateway .licenseField {
+  height:46px!important;min-height:46px!important;border-radius:10px!important;
+  font-size:12px!important;padding:0 13px!important;
+  background:#0e0d13!important;border-color:#443d4e!important;
+  transition:border-color .2s ease,box-shadow .2s ease!important;
+}
+body.afx-v10 .afx52Gateway .licenseField::placeholder {color:#857c8e!important;opacity:1!important}
+body.afx-v10 .afx52Gateway .licenseField:focus-visible {border-color:var(--accent,#5500ff)!important;box-shadow:0 0 0 3px rgba(var(--afx-rgb),.15)!important}
+body.afx-v10 .afx52Gateway .licenseActivate:not(.licenseRenew),body.afx-v10 .afx52Gateway .freeKeyRequestButton {min-height:46px!important;border-radius:10px!important}
+body.afx-v10 .freeKeyRequest {margin-top:25px!important;padding-top:23px!important}
+body.afx-v10 .freeKeyRequestTitle {font-size:13px!important}
+body.afx-v10 .freeKeyRequestHelp {font-size:11px!important;margin-bottom:13px!important}
+body.afx-v10 .afx52Footer {padding:13px 28px!important}
+body.afx-v10 .licenseState.show,body.afx-v10 .freeKeyRequestMessage {overflow-wrap:anywhere!important}
+body.afx-v10 .licenseModal .licenseCard :is(button,input):focus-visible {outline:2px solid var(--accent,#5500ff)!important;outline-offset:2px!important}
+body.afx-v10 .homeHero {padding-top:29px!important}
+body.afx-v10 .homeTitle {margin-top:0!important}
+body.afx-v10 .afx56HomeMark .afx52-logo .afx52-badge,
+body.afx-v10 .afx56HomeMark .afx52-logo .afx53-glyph {border-radius:12px!important}
+/* Same clean surfaces in the approved light theme. Square remains #454545. */
+body.afx-v10[data-afx-theme='light'] .licenseCard {background:#faf9fc!important;border-color:#d0c9db!important}
+body.afx-v10[data-afx-theme='light'] .afx52Intro {background:linear-gradient(145deg,#f1eafa,#e7e1ee)!important}
+body.afx-v10[data-afx-theme='light'] .afx52Gateway .licenseField {background:#fff!important;border-color:#cfc4dc!important;color:#211a2c!important}
+body.afx-v10[data-afx-theme='light'] .licenseBrandVersion {color:#604f73!important}
+
+@media(max-width:780px){
+ body.afx-v10 .licenseCard,html.afx-license-locked body.afx-v10 .licenseModal .licenseCard{max-width:465px!important}
+ body.afx-v10 .afx52Columns{display:block!important}
+ body.afx-v10 .afx52BrandRow {padding:12px 21px!important;min-height:68px!important}
+ body.afx-v10 .afx52Intro {padding:21px 21px 18px!important}
+ body.afx-v10 .afx52Eyebrow {margin-bottom:11px!important;font-size:9px!important}
+ body.afx-v10 .licenseKicker {display:none!important}
+ body.afx-v10 .licenseTitle {font-size:24px!important;margin-bottom:8px!important;max-width:none!important}
+ body.afx-v10 .licenseCopy {font-size:11px!important;max-width:none!important}
+ body.afx-v10 .afx52Rule,body.afx-v10 .afx52SideNote {display:none!important}
+ body.afx-v10 .afx52FormColumn {padding:21px 21px 22px!important}
+ body.afx-v10 .afx52FormLabel {margin-bottom:14px!important}
+ body.afx-v10 .freeKeyRequest {margin-top:18px!important;padding-top:19px!important}
+ body.afx-v10 .afx52Footer {padding:11px 21px!important}
+}
+@media(max-width:390px){
+ body.afx-v10 .afx52BrandRow {padding:11px 15px!important}
+ body.afx-v10 .afx52Intro {padding:17px 15px!important}
+ body.afx-v10 .afx52FormColumn {padding:17px 15px!important}
+ body.afx-v10 .licenseTitle {font-size:22px!important}
+ body.afx-v10 .licenseBrandVersion {font-size:7px!important;padding:6px!important}
+ body.afx-v10 .afx52Footer {padding:10px 15px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ body.afx-v10 .afx52Gateway .licenseField {transition:none!important}
+}

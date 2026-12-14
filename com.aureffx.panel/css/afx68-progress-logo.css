@@ -1,0 +1,81 @@
+/* REV68: crisp complete vector including the tilted outline and all AFX letters.
+   Mask SVG is alpha-only; Main Color remains controlled by the existing --accent.
+   This does NOT touch the login, category/header marks, or the Apply logic. */
+body.afx-v10 .applyProgressLogo.afx-logo-replaced {
+  width:94px!important;height:62px!important;min-width:94px!important;min-height:62px!important;
+  flex:0 0 94px!important;display:block!important;position:relative!important;
+  overflow:visible!important;background:none!important;border:0!important;
+  transform:none!important;filter:none!important;animation:none!important;
+}
+body.afx-v10 .applyProgressLogo .afx68ProgressMark {
+  display:block!important;position:absolute!important;inset:0!important;
+  width:100%!important;height:100%!important;
+  background:var(--accent,#5500ff)!important;
+  -webkit-mask-image:url('../assets/afx68-progress-logo.svg')!important;
+  mask-image:url('../assets/afx68-progress-logo.svg')!important;
+  -webkit-mask-size:contain!important;mask-size:contain!important;
+  -webkit-mask-position:center!important;mask-position:center!important;
+  -webkit-mask-repeat:no-repeat!important;mask-repeat:no-repeat!important;
+  transform:none!important;animation:none!important;opacity:1!important;
+}
+@media (max-width:410px) {
+  body.afx-v10 .applyProgressLogo.afx-logo-replaced {width:76px!important;min-width:76px!important;flex-basis:76px!important;height:54px!important;min-height:54px!important}
+}
+
+
+/* CUSTOMER 2.0.6 visual polish — isolated from licensing, catalog, My Effects
+   and ExtendScript. Mouse illumination works with Windows Reduced Motion;
+   the panel's own Animations switch remains authoritative. */
+/* Windows CEP scrollbar, discreet like AFX Motion. Also covers modal and
+   side panels which become independently scrollable in compact AE docks. */
+body.afx-v10 *::-webkit-scrollbar{
+  width:6px!important;height:6px!important;
+}
+body.afx-v10 *::-webkit-scrollbar-track,
+body.afx-v10 *::-webkit-scrollbar-corner{
+  background:transparent!important;
+}
+body.afx-v10 *::-webkit-scrollbar-thumb{
+  background:#504b58!important;border-radius:999px!important;
+  border:1px solid rgba(11,11,15,.28)!important;
+  background-clip:padding-box!important;
+}
+body.afx-v10 *::-webkit-scrollbar-thumb:hover{
+  background:rgba(var(--afx-rgb),.70)!important;
+  border-color:transparent!important;
+}
+body.afx-v10[data-afx-theme="light"] *::-webkit-scrollbar-thumb{
+  background:#b5b0bc!important;border-color:rgba(255,255,255,.34)!important;
+}
+body.afx-v10[data-afx-theme="light"] *::-webkit-scrollbar-thumb:hover{
+  background:rgba(var(--afx-rgb),.62)!important;border-color:transparent!important;
+}
+body.afx-v10 #home,body.afx-v10 .afx-sidebar,
+body.afx-v10 .content,body.afx-v10 .profile,
+body.afx-v10 .licenseModal,body.afx-v10 .licenseCard,
+body.afx-v10 .customCardModal,body.afx-v10 .categories{
+  scrollbar-width:thin;scrollbar-color:#504b58 transparent;
+}
+body.afx-v10[data-afx-theme="light"] #home,
+body.afx-v10[data-afx-theme="light"] .afx-sidebar,
+body.afx-v10[data-afx-theme="light"] .content,
+body.afx-v10[data-afx-theme="light"] .profile,
+body.afx-v10[data-afx-theme="light"] .licenseModal,
+body.afx-v10[data-afx-theme="light"] .licenseCard,
+body.afx-v10[data-afx-theme="light"] .customCardModal{
+  scrollbar-color:#b5b0bc transparent;
+}
+@media(max-width:520px){
+  body.afx-v10 *::-webkit-scrollbar{width:5px!important;height:5px!important}
+}
+/* Windows may set prefers-reduced-motion=reduce when UI animations are off.
+   Keep the cursor-following positional LIGHT visible: its position is driven
+   directly by mouse input, not by CSS keyframes or OS animation settings. */
+@media(prefers-reduced-motion:reduce){
+  body.afx-v10:not(.afx-no-motion) #home:not(.hidden) .afx-home-cursor-light{
+    display:block!important;transition:none!important;
+  }
+  body.afx-v10:not(.afx-no-motion) #home:not(.hidden) .afx-home-cursor-light.is-active{
+    opacity:1!important;
+  }
+}

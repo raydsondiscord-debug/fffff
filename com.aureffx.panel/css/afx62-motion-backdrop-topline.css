@@ -1,0 +1,41 @@
+/* AFX Effects REV62 — two visual details from the approved AFX Motion screenshot.
+   Scoped exclusively to the CEP license gateway. No licensing/JS/host changes.
+   The external backdrop is deliberately INDEPENDENT from the panel Home background.
+   Light theme keeps the already-approved light background of REV61. */
+body.afx-v10:not([data-afx-theme="light"]) .licenseModal,
+html.afx-license-locked body.afx-v10:not([data-afx-theme="light"]) .licenseModal {
+  background:
+    radial-gradient(ellipse 48% 23% at 50% 0%, rgba(75,0,255,.29), transparent 87%),
+    linear-gradient(180deg,#0f0f13 0%,#0e0e12 30%,#0b0b0e 47%,#09090c 74%,#0b0b0e 85%)!important;
+}
+/* One continuous 2px violet-to-lilac hairline, fading at rounded ends.
+   REV52 and earlier intentionally disabled ::before on the old login;
+   explicitly restore it ONLY for the new REV60+ gateway. */
+body.afx-v10 .licenseCard.afx60MotionGateway::before,
+html.afx-license-locked body.afx-v10 .licenseModal .licenseCard.afx60MotionGateway::before {
+  content:""!important;
+  display:block!important;
+  position:absolute!important;
+  top:0!important;
+  left:0!important;
+  width:100%!important;
+  height:2px!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:linear-gradient(90deg,transparent 0%,#4709f5 36%,#7544f8 66%,transparent 100%)!important;
+  box-shadow:none!important;
+  opacity:1!important;
+  pointer-events:none!important;
+  z-index:4!important;
+}
+
+/* The Motion screenshot has a very subtle two-axis shade in the form column:
+   about #151519 at upper-left and #0f0f11 at lower-right.
+   Keep the already-approved light theme white and every element/layout intact. */
+body.afx-v10:not([data-afx-theme="light"]) .afx60MotionGateway .afx52FormColumn {
+  background:
+    linear-gradient(90deg,transparent,rgba(0,0,0,.105)),
+    linear-gradient(180deg,#151519 0%,#111113 100%)!important;
+}
